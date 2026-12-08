@@ -1,0 +1,216 @@
+query_id,property_id,fy,group,topic,channel,response_hours
+1,GP0005,2023-24,pilot,Payment not reflected,in_person,47.6
+2,GP0009,2024-25,pilot,Tax amount dispute,in_person,76.5
+3,GP0011,2023-24,pilot,Receipt not received,in_person,57.6
+4,GP0011,2024-25,pilot,Receipt not received,in_person,57.0
+5,GP0013,2023-24,control,Rebate eligibility,in_person,55.3
+6,GP0022,2023-24,pilot,Name correction,in_person,32.8
+7,GP0023,2023-24,pilot,Rebate eligibility,in_person,22.5
+8,GP0024,2023-24,pilot,Due date query,in_person,93.4
+9,GP0029,2023-24,pilot,Name correction,in_person,74.4
+10,GP0030,2024-25,pilot,Payment not reflected,in_person,98.2
+11,GP0030,2025-26,pilot,Name correction,portal,24.0
+12,GP0032,2024-25,control,Rebate eligibility,in_person,68.1
+13,GP0032,2025-26,control,Name correction,in_person,96.6
+14,GP0035,2023-24,control,Rebate eligibility,in_person,60.6
+15,GP0039,2023-24,control,Name correction,in_person,65.7
+16,GP0047,2023-24,pilot,Receipt not received,in_person,47.2
+17,GP0047,2024-25,pilot,Name correction,in_person,85.9
+18,GP0047,2025-26,pilot,Payment not reflected,portal,23.8
+19,GP0048,2023-24,control,Name correction,in_person,102.7
+20,GP0048,2025-26,control,Due date query,in_person,69.8
+21,GP0049,2024-25,pilot,Tax amount dispute,in_person,77.6
+22,GP0052,2023-24,control,Rebate eligibility,in_person,90.8
+23,GP0053,2025-26,control,Name correction,in_person,107.8
+24,GP0056,2023-24,pilot,Due date query,in_person,77.9
+25,GP0057,2025-26,pilot,Tax amount dispute,portal,9.8
+26,GP0060,2023-24,control,Due date query,in_person,23.0
+27,GP0062,2023-24,control,Name correction,in_person,99.2
+28,GP0062,2025-26,control,Receipt not received,in_person,127.9
+29,GP0064,2025-26,control,Payment not reflected,in_person,84.4
+30,GP0066,2024-25,pilot,Name correction,in_person,34.8
+31,GP0070,2024-25,pilot,Name correction,in_person,107.5
+32,GP0072,2024-25,pilot,Payment not reflected,in_person,66.0
+33,GP0073,2025-26,control,Receipt not received,in_person,63.9
+34,GP0078,2025-26,control,Due date query,in_person,53.4
+35,GP0080,2024-25,control,Due date query,in_person,62.6
+36,GP0084,2024-25,pilot,Rebate eligibility,in_person,102.5
+37,GP0084,2025-26,pilot,Payment not reflected,portal,20.7
+38,GP0089,2024-25,control,Tax amount dispute,in_person,81.9
+39,GP0091,2023-24,control,Payment not reflected,in_person,51.3
+40,GP0093,2025-26,pilot,Receipt not received,portal,11.0
+41,GP0095,2024-25,control,Payment not reflected,in_person,58.2
+42,GP0096,2024-25,control,Tax amount dispute,in_person,63.8
+43,GP0096,2025-26,control,Due date query,in_person,49.4
+44,GP0098,2024-25,control,Payment not reflected,in_person,82.3
+45,GP0102,2023-24,control,Due date query,in_person,48.4
+46,GP0103,2025-26,control,Name correction,in_person,85.5
+47,GP0111,2024-25,control,Payment not reflected,in_person,83.0
+48,GP0112,2023-24,control,Payment not reflected,in_person,83.6
+49,GP0116,2025-26,pilot,Receipt not received,portal,21.1
+50,GP0118,2023-24,control,Rebate eligibility,in_person,83.8
+51,GP0121,2025-26,control,Tax amount dispute,in_person,78.5
+52,GP0122,2024-25,control,Rebate eligibility,in_person,39.7
+53,GP0122,2025-26,control,Tax amount dispute,in_person,78.0
+54,GP0126,2024-25,control,Receipt not received,in_person,82.4
+55,GP0129,2023-24,control,Name correction,in_person,66.6
+56,GP0131,2023-24,control,Payment not reflected,in_person,47.7
+57,GP0133,2024-25,control,Receipt not received,in_person,76.8
+58,GP0134,2023-24,control,Name correction,in_person,34.1
+59,GP0135,2024-25,control,Tax amount dispute,in_person,53.6
+60,GP0136,2023-24,pilot,Due date query,in_person,43.0
+61,GP0141,2023-24,control,Payment not reflected,in_person,56.7
+62,GP0144,2024-25,pilot,Name correction,in_person,77.4
+63,GP0148,2023-24,control,Rebate eligibility,in_person,57.1
+64,GP0149,2024-25,control,Tax amount dispute,in_person,62.2
+65,GP0150,2025-26,control,Due date query,in_person,96.4
+66,GP0151,2024-25,pilot,Name correction,in_person,62.6
+67,GP0158,2024-25,pilot,Due date query,in_person,49.9
+68,GP0158,2025-26,pilot,Payment not reflected,portal,20.8
+69,GP0164,2024-25,control,Receipt not received,in_person,45.6
+70,GP0166,2024-25,control,Receipt not received,in_person,74.5
+71,GP0168,2024-25,control,Rebate eligibility,in_person,64.8
+72,GP0168,2025-26,control,Name correction,in_person,100.3
+73,GP0170,2024-25,control,Rebate eligibility,in_person,22.3
+74,GP0172,2023-24,control,Rebate eligibility,in_person,98.6
+75,GP0183,2024-25,pilot,Rebate eligibility,in_person,123.4
+76,GP0185,2025-26,pilot,Due date query,portal,25.6
+77,GP0186,2025-26,pilot,Receipt not received,portal,18.3
+78,GP0188,2025-26,control,Tax amount dispute,in_person,109.5
+79,GP0189,2025-26,pilot,Rebate eligibility,portal,16.1
+80,GP0190,2023-24,control,Tax amount dispute,in_person,88.9
+81,GP0192,2025-26,pilot,Name correction,portal,22.0
+82,GP0193,2024-25,pilot,Receipt not received,in_person,106.5
+83,GP0195,2023-24,pilot,Receipt not received,in_person,74.1
+84,GP0197,2025-26,pilot,Tax amount dispute,portal,26.1
+85,GP0201,2025-26,pilot,Due date query,portal,7.5
+86,GP0202,2023-24,pilot,Rebate eligibility,in_person,71.9
+87,GP0204,2024-25,control,Payment not reflected,in_person,104.4
+88,GP0205,2024-25,pilot,Payment not reflected,in_person,63.9
+89,GP0209,2023-24,control,Tax amount dispute,in_person,62.3
+90,GP0209,2024-25,control,Rebate eligibility,in_person,79.5
+91,GP0215,2024-25,pilot,Tax amount dispute,in_person,70.3
+92,GP0215,2025-26,pilot,Receipt not received,portal,17.6
+93,GP0218,2024-25,control,Tax amount dispute,in_person,106.5
+94,GP0219,2023-24,pilot,Payment not reflected,in_person,44.4
+95,GP0221,2023-24,control,Payment not reflected,in_person,61.2
+96,GP0221,2024-25,control,Due date query,in_person,83.4
+97,GP0221,2025-26,control,Name correction,in_person,56.1
+98,GP0224,2024-25,control,Payment not reflected,in_person,37.8
+99,GP0229,2024-25,control,Receipt not received,in_person,71.7
+100,GP0231,2025-26,control,Due date query,in_person,59.5
+101,GP0233,2024-25,control,Payment not reflected,in_person,35.6
+102,GP0233,2025-26,control,Name correction,in_person,27.5
+103,GP0238,2023-24,pilot,Receipt not received,in_person,46.9
+104,GP0241,2023-24,pilot,Due date query,in_person,114.6
+105,GP0241,2024-25,pilot,Payment not reflected,in_person,67.2
+106,GP0245,2023-24,pilot,Rebate eligibility,in_person,74.2
+107,GP0246,2025-26,control,Tax amount dispute,in_person,92.2
+108,GP0248,2023-24,pilot,Payment not reflected,in_person,60.3
+109,GP0248,2024-25,pilot,Rebate eligibility,in_person,65.8
+110,GP0250,2023-24,pilot,Payment not reflected,in_person,65.7
+111,GP0251,2024-25,pilot,Payment not reflected,in_person,47.3
+112,GP0252,2023-24,pilot,Due date query,in_person,77.7
+113,GP0254,2023-24,control,Rebate eligibility,in_person,64.6
+114,GP0255,2023-24,pilot,Rebate eligibility,in_person,40.7
+115,GP0257,2024-25,control,Name correction,in_person,47.2
+116,GP0259,2023-24,control,Payment not reflected,in_person,57.4
+117,GP0260,2024-25,control,Rebate eligibility,in_person,64.6
+118,GP0261,2025-26,control,Name correction,in_person,60.8
+119,GP0267,2025-26,pilot,Receipt not received,portal,25.5
+120,GP0271,2024-25,control,Tax amount dispute,in_person,55.5
+121,GP0271,2025-26,control,Tax amount dispute,in_person,59.5
+122,GP0277,2023-24,control,Due date query,in_person,67.5
+123,GP0277,2024-25,control,Due date query,in_person,74.7
+124,GP0281,2023-24,pilot,Receipt not received,in_person,60.7
+125,GP0281,2025-26,pilot,Receipt not received,portal,20.1
+126,GP0283,2024-25,control,Rebate eligibility,in_person,93.8
+127,GP0284,2025-26,control,Receipt not received,in_person,112.4
+128,GP0286,2025-26,control,Payment not reflected,in_person,86.0
+129,GP0296,2024-25,pilot,Tax amount dispute,in_person,63.9
+130,GP0297,2023-24,pilot,Rebate eligibility,in_person,99.9
+131,GP0301,2023-24,pilot,Rebate eligibility,in_person,37.6
+132,GP0302,2023-24,control,Tax amount dispute,in_person,69.2
+133,GP0305,2025-26,control,Due date query,in_person,68.6
+134,GP0306,2023-24,pilot,Name correction,in_person,19.1
+135,GP0308,2024-25,pilot,Due date query,in_person,31.5
+136,GP0308,2025-26,pilot,Payment not reflected,portal,17.2
+137,GP0312,2023-24,control,Receipt not received,in_person,20.4
+138,GP0313,2024-25,control,Receipt not received,in_person,96.8
+139,GP0314,2023-24,control,Due date query,in_person,115.7
+140,GP0317,2023-24,pilot,Tax amount dispute,in_person,74.7
+141,GP0321,2025-26,pilot,Rebate eligibility,portal,26.3
+142,GP0324,2023-24,control,Receipt not received,in_person,63.9
+143,GP0324,2024-25,control,Payment not reflected,in_person,68.3
+144,GP0325,2023-24,control,Tax amount dispute,in_person,89.1
+145,GP0325,2025-26,control,Name correction,in_person,87.7
+146,GP0326,2024-25,pilot,Rebate eligibility,in_person,52.9
+147,GP0335,2023-24,pilot,Tax amount dispute,in_person,60.3
+148,GP0345,2023-24,control,Tax amount dispute,in_person,120.1
+149,GP0347,2023-24,pilot,Tax amount dispute,in_person,105.1
+150,GP0349,2023-24,control,Tax amount dispute,in_person,88.4
+151,GP0349,2025-26,control,Due date query,in_person,71.8
+152,GP0350,2023-24,pilot,Rebate eligibility,in_person,44.4
+153,GP0353,2024-25,pilot,Due date query,in_person,64.5
+154,GP0355,2024-25,control,Due date query,in_person,78.1
+155,GP0356,2024-25,pilot,Due date query,in_person,84.9
+156,GP0358,2023-24,control,Tax amount dispute,in_person,40.2
+157,GP0358,2024-25,control,Payment not reflected,in_person,77.9
+158,GP0359,2024-25,pilot,Payment not reflected,in_person,17.1
+159,GP0359,2025-26,pilot,Tax amount dispute,portal,16.0
+160,GP0362,2025-26,control,Name correction,in_person,85.4
+161,GP0365,2024-25,control,Name correction,in_person,83.2
+162,GP0366,2025-26,pilot,Name correction,portal,23.4
+163,GP0367,2025-26,pilot,Receipt not received,portal,9.3
+164,GP0370,2024-25,pilot,Name correction,in_person,93.7
+165,GP0379,2024-25,pilot,Name correction,in_person,55.9
+166,GP0382,2023-24,pilot,Name correction,in_person,72.1
+167,GP0384,2024-25,control,Due date query,in_person,63.3
+168,GP0388,2023-24,control,Payment not reflected,in_person,87.6
+169,GP0388,2024-25,control,Receipt not received,in_person,142.6
+170,GP0389,2023-24,pilot,Receipt not received,in_person,96.0
+171,GP0390,2025-26,pilot,Due date query,portal,14.5
+172,GP0398,2023-24,control,Name correction,in_person,75.0
+173,GP0401,2023-24,control,Receipt not received,in_person,68.5
+174,GP0401,2025-26,control,Rebate eligibility,in_person,56.5
+175,GP0405,2023-24,control,Tax amount dispute,in_person,84.4
+176,GP0408,2025-26,pilot,Payment not reflected,portal,17.9
+177,GP0410,2023-24,pilot,Name correction,in_person,47.5
+178,GP0413,2024-25,pilot,Tax amount dispute,in_person,45.6
+179,GP0419,2025-26,control,Due date query,in_person,33.5
+180,GP0421,2025-26,control,Receipt not received,in_person,53.1
+181,GP0422,2024-25,pilot,Tax amount dispute,in_person,75.7
+182,GP0424,2024-25,control,Payment not reflected,in_person,47.3
+183,GP0426,2024-25,pilot,Receipt not received,in_person,77.7
+184,GP0428,2023-24,pilot,Due date query,in_person,57.4
+185,GP0431,2023-24,control,Tax amount dispute,in_person,66.0
+186,GP0432,2023-24,pilot,Receipt not received,in_person,131.5
+187,GP0432,2025-26,pilot,Rebate eligibility,portal,2.8
+188,GP0438,2023-24,pilot,Due date query,in_person,64.3
+189,GP0439,2024-25,control,Tax amount dispute,in_person,85.2
+190,GP0443,2024-25,pilot,Name correction,in_person,57.8
+191,GP0448,2024-25,control,Payment not reflected,in_person,67.7
+192,GP0448,2025-26,control,Rebate eligibility,in_person,87.2
+193,GP0450,2023-24,pilot,Payment not reflected,in_person,77.9
+194,GP0452,2023-24,pilot,Due date query,in_person,52.5
+195,GP0454,2023-24,control,Due date query,in_person,126.3
+196,GP0459,2025-26,control,Name correction,in_person,82.1
+197,GP0463,2023-24,pilot,Tax amount dispute,in_person,88.7
+198,GP0464,2025-26,pilot,Name correction,portal,21.5
+199,GP0465,2025-26,pilot,Tax amount dispute,portal,14.7
+200,GP0467,2025-26,control,Due date query,in_person,63.7
+201,GP0469,2025-26,pilot,Name correction,portal,21.7
+202,GP0470,2025-26,pilot,Due date query,portal,12.0
+203,GP0471,2025-26,pilot,Name correction,portal,11.4
+204,GP0472,2023-24,control,Due date query,in_person,140.2
+205,GP0474,2023-24,control,Name correction,in_person,93.9
+206,GP0478,2024-25,pilot,Payment not reflected,in_person,103.2
+207,GP0482,2024-25,control,Rebate eligibility,in_person,77.3
+208,GP0487,2023-24,control,Receipt not received,in_person,66.0
+209,GP0488,2025-26,pilot,Name correction,portal,21.7
+210,GP0489,2023-24,control,Rebate eligibility,in_person,69.6
+211,GP0491,2023-24,pilot,Receipt not received,in_person,55.8
+212,GP0493,2024-25,control,Payment not reflected,in_person,84.3
+213,GP0495,2024-25,control,Tax amount dispute,in_person,96.8
+214,GP0497,2025-26,pilot,Rebate eligibility,portal,24.0
+215,GP0499,2025-26,pilot,Tax amount dispute,portal,15.3
